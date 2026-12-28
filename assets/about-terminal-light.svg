@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="230" viewBox="0 0 820 230" role="img" aria-label="Terminal output for echo soham">
+  <rect width="820" height="230" rx="12" fill="#F8FAFC" stroke="#DCDEE2" stroke-width="1.5"/>
+  <path d="M 0 12 Q 0 0 12 0 L 808 0 Q 820 0 820 12 L 820 36 L 0 36 Z" fill="#E2E8F0"/>
+  <circle cx="22" cy="18" r="6" fill="#FF5F56"/>
+  <circle cx="42" cy="18" r="6" fill="#FFBD2E"/>
+  <circle cx="62" cy="18" r="6" fill="#27C93F"/>
+  <text x="410" y="22" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">soham — zsh — 80x12</text>
+
+  <text x="26" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">
+    <tspan fill="#173DED" font-weight="700">%soham~</tspan>
+    <tspan fill="#000029"> echo soham</tspan>
+  </text>
+
+  <text x="26" y="100" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">
+    <tspan fill="#475569">role        </tspan><tspan fill="#173DED">:</tspan><tspan fill="#000029"> Senior Year Electronics &amp; Computer Engineering</tspan>
+  </text>
+  <text x="26" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">
+    <tspan fill="#475569">location    </tspan><tspan fill="#173DED">:</tspan><tspan fill="#000029"> Pune, India</tspan>
+  </text>
+  <text x="26" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">
+    <tspan fill="#475569">os          </tspan><tspan fill="#173DED">:</tspan><tspan fill="#000029"> macOS · Linux · Windows</tspan>
+  </text>
+  <text x="26" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">
+    <tspan fill="#475569">powered_by  </tspan><tspan fill="#173DED">:</tspan><tspan fill="#000029"> Coffee ☕</tspan>
+  </text>
+  <text x="26" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">
+    <tspan fill="#475569">open_to     </tspan><tspan fill="#173DED">:</tspan><tspan fill="#000029"> Collaborations, Projects &amp; Meetups</tspan>
+  </text>
+</svg>
