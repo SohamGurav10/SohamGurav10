@@ -45,51 +45,55 @@
 
 <h3>Languages</h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,c,cpp,java,js,dart,go&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,c,cpp,java,js,dart,go&theme=light" />
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,java,js,dart,go&theme=dark" alt="Languages: Python, C, C++, Java, JavaScript, Dart, Go" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cc%2Ccpp%2Cjava%2Cjs%2Cdart%2Cgo&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cc%2Ccpp%2Cjava%2Cjs%2Cdart%2Cgo&theme=light" />
+  <img src="https://skillicons.dev/icons?i=py%2Cc%2Ccpp%2Cjava%2Cjs%2Cdart%2Cgo&theme=dark" alt="Languages: Python, C, C++, Java, JavaScript, Dart, Go" />
 </picture>
 
 <br/>
 
 <h3>Frontend &amp; Mobile</h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,html,css,flutter&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,html,css,flutter&theme=light" />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,flutter&theme=dark" alt="Frontend & Mobile: React, Next.js, HTML, CSS, Flutter" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Chtml%2Ccss%2Cflutter&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Chtml%2Ccss%2Cflutter&theme=light" />
+  <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Chtml%2Ccss%2Cflutter&theme=dark" alt="Frontend & Mobile: React, Next.js, HTML, CSS, Flutter" />
 </picture>
 
 <br/>
 
 <h3>Backend &amp; Databases</h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,go,mongodb,postgres,mysql,redis,firebase&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,go,mongodb,postgres,mysql,redis,firebase&theme=light" />
-  <img src="https://skillicons.dev/icons?i=fastapi,go,mongodb,postgres,mysql,redis,firebase&theme=dark" alt="Backend & Databases: FastAPI, Go, MongoDB, PostgreSQL, MySQL, Redis, Firebase" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Cgo%2Cmongodb%2Cpostgres%2Cmysql%2Credis%2Cfirebase&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi%2Cgo%2Cmongodb%2Cpostgres%2Cmysql%2Credis%2Cfirebase&theme=light" />
+  <img src="https://skillicons.dev/icons?i=fastapi%2Cgo%2Cmongodb%2Cpostgres%2Cmysql%2Credis%2Cfirebase&theme=dark" alt="Backend & Databases: FastAPI, Go, MongoDB, PostgreSQL, MySQL, Redis, Firebase" />
 </picture>
 
-<br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Spring_AI-000029?style=for-the-badge&logo=spring&logoColor=173DED" height="28" alt="Spring AI" />
+</p>
 
 <h3>Testing, DevOps &amp; Cloud</h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytest,docker,linux,git,github,postman&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytest,docker,linux,git,github,postman&theme=light" />
-  <img src="https://skillicons.dev/icons?i=pytest,docker,linux,git,github,postman&theme=dark" alt="Testing, DevOps & Cloud: Pytest, Docker, Linux, Git, GitHub, Postman" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Clinux%2Cgit%2Cgithub%2Cpostman&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Clinux%2Cgit%2Cgithub%2Cpostman&theme=light" />
+  <img src="https://skillicons.dev/icons?i=docker%2Clinux%2Cgit%2Cgithub%2Cpostman&theme=dark" alt="Testing, DevOps & Cloud: Docker, Linux, Git, GitHub, Postman" />
 </picture>
-<br/><br/>
-<img src="https://img.shields.io/badge/Podman-000029?style=for-the-badge&logo=podman&logoColor=173DED" height="28" alt="Podman" />
-&nbsp;
-<img src="https://img.shields.io/badge/ngrok-000029?style=for-the-badge&logo=ngrok&logoColor=DCDEE2" height="28" alt="ngrok" />
-&nbsp;
-<img src="https://img.shields.io/badge/Cloudflared-000029?style=for-the-badge&logo=cloudflare&logoColor=173DED" height="28" alt="Cloudflared" />
 
-<br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Pytest-000029?style=for-the-badge&logo=pytest&logoColor=173DED" height="28" alt="Pytest" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Podman-000029?style=for-the-badge&logo=podman&logoColor=173DED" height="28" alt="Podman" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/ngrok-000029?style=for-the-badge&logo=ngrok&logoColor=DCDEE2" height="28" alt="ngrok" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Cloudflared-000029?style=for-the-badge&logo=cloudflare&logoColor=173DED" height="28" alt="Cloudflared" />
+</p>
 
 <h3>Operating Systems</h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=windows,apple,linux&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=windows,apple,linux&theme=light" />
-  <img src="https://skillicons.dev/icons?i=windows,apple,linux&theme=dark" alt="Operating Systems: Windows, macOS, Linux" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=windows%2Capple%2Clinux&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=windows%2Capple%2Clinux&theme=light" />
+  <img src="https://skillicons.dev/icons?i=windows%2Capple%2Clinux&theme=dark" alt="Operating Systems: Windows, macOS, Linux" />
 </picture>
 
 </div>
