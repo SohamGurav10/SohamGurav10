@@ -14,15 +14,6 @@
   <img src="./assets/portfolio-cta.svg" width="520" alt="Brewed with Coffee — Explore my portfolio at www.sohamgurav.me" />
 </a>
 
-<br/><br/>
-
-<!-- Contribution Snake (Blue Accent) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SohamGurav10/SohamGurav10/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SohamGurav10/SohamGurav10/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/SohamGurav10/SohamGurav10/output/github-snake.svg" width="100%" alt="GitHub Contribution Snake" />
-</picture>
-
 </div>
 
 ---
