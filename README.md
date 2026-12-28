@@ -68,9 +68,7 @@
   <img src="https://skillicons.dev/icons?i=fastapi%2Cgo%2Cmongodb%2Cpostgres%2Cmysql%2Credis%2Cfirebase&theme=dark" alt="Backend & Databases: FastAPI, Go, MongoDB, PostgreSQL, MySQL, Redis, Firebase" />
 </picture>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Spring_AI-161110?style=for-the-badge&logo=spring&logoColor=B93832" height="28" alt="Spring AI" />
-</p>
+<br/>
 
 <h3>Testing, DevOps &amp; Cloud</h3>
 <picture>
@@ -214,6 +212,10 @@
 
 <br/>
 
-<sub>Always down for a coffee and a good engineering problem.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img src="./assets/footer-dark.svg" width="580" alt="Always down for a coffee and a good engineering problem." />
+</picture>
 
 </div>
