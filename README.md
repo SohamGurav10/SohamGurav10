@@ -69,7 +69,7 @@
 </picture>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Spring_AI-000029?style=for-the-badge&logo=spring&logoColor=173DED" height="28" alt="Spring AI" />
+  <img src="https://img.shields.io/badge/Spring_AI-161110?style=for-the-badge&logo=spring&logoColor=B93832" height="28" alt="Spring AI" />
 </p>
 
 <h3>Testing, DevOps &amp; Cloud</h3>
@@ -80,13 +80,13 @@
 </picture>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pytest-000029?style=for-the-badge&logo=pytest&logoColor=173DED" height="28" alt="Pytest" />
+  <img src="https://img.shields.io/badge/Pytest-161110?style=for-the-badge&logo=pytest&logoColor=B93832" height="28" alt="Pytest" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Podman-000029?style=for-the-badge&logo=podman&logoColor=173DED" height="28" alt="Podman" />
+  <img src="https://img.shields.io/badge/Podman-161110?style=for-the-badge&logo=podman&logoColor=B93832" height="28" alt="Podman" />
   &nbsp;
-  <img src="https://img.shields.io/badge/ngrok-000029?style=for-the-badge&logo=ngrok&logoColor=DCDEE2" height="28" alt="ngrok" />
+  <img src="https://img.shields.io/badge/ngrok-161110?style=for-the-badge&logo=ngrok&logoColor=E6EDF3" height="28" alt="ngrok" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Cloudflared-000029?style=for-the-badge&logo=cloudflare&logoColor=173DED" height="28" alt="Cloudflared" />
+  <img src="https://img.shields.io/badge/Cloudflared-161110?style=for-the-badge&logo=cloudflare&logoColor=B93832" height="28" alt="Cloudflared" />
 </p>
 
 <h3>Operating Systems</h3>
@@ -193,21 +193,21 @@
   <tr>
     <td align="center">
       <a href="https://www.sohamgurav.me/resume.pdf" download="Soham_Gurav_Resume.pdf">
-        <img src="https://img.shields.io/badge/Resume-173DED?style=for-the-badge&logo=readthedocs&logoColor=white" height="28" alt="Download Resume" />
+        <img src="https://img.shields.io/badge/Resume-91302C?style=for-the-badge&logo=readthedocs&logoColor=white" height="28" alt="Download Resume" />
       </a>
     </td>
     <td align="center">
       <a href="mailto:sohamgurav808@gmail.com">
-        <img src="https://img.shields.io/badge/Email-000051?style=for-the-badge&logo=gmail&logoColor=DCDEE2" height="28" alt="Email" />
+        <img src="https://img.shields.io/badge/Email-1F1311?style=for-the-badge&logo=gmail&logoColor=E6EDF3" height="28" alt="Email" />
       </a>
     </td>
     <td align="center">
       <a href="https://www.linkedin.com/in/soham-gurav-a60734303/">
-        <img src="https://img.shields.io/badge/LinkedIn-173DED?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
+        <img src="https://img.shields.io/badge/LinkedIn-91302C?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
       </a>
     </td>
     <td align="center">
-      <img src="https://komarev.com/ghpvc/?username=SohamGurav10&style=for-the-badge&color=173DED&labelColor=000029&label=VISITORS" height="28" alt="Profile Views" />
+      <img src="https://komarev.com/ghpvc/?username=SohamGurav10&style=for-the-badge&color=91302C&labelColor=161110&label=VISITORS" height="28" alt="Profile Views" />
     </td>
   </tr>
 </table>
